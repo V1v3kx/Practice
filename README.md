@@ -7,6 +7,7 @@ Daily practice just to maintain the streak
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/V1v3kx/Practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/V1v3kx/Practice/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/V1v3kx/Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/V1v3kx/Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0414-third-maximum-number](https://github.com/V1v3kx/Practice/tree/main/0414-third-maximum-number/) | Easy |
@@ -41,6 +42,7 @@ Daily practice just to maintain the streak
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/V1v3kx/Practice/tree/main/0007-reverse-integer/) | Medium |
+| [0189-rotate-array](https://github.com/V1v3kx/Practice/tree/main/0189-rotate-array/) | Medium |
 | [0412-fizz-buzz](https://github.com/V1v3kx/Practice/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/V1v3kx/Practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/V1v3kx/Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -63,6 +65,7 @@ Daily practice just to maintain the streak
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/V1v3kx/Practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/V1v3kx/Practice/tree/main/0189-rotate-array/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/V1v3kx/Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/V1v3kx/Practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Binary Search
