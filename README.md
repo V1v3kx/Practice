@@ -13,6 +13,7 @@ Daily practice just to maintain the streak
 | [0414-third-maximum-number](https://github.com/V1v3kx/Practice/tree/main/0414-third-maximum-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/V1v3kx/Practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/V1v3kx/Practice/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/V1v3kx/Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/V1v3kx/Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/V1v3kx/Practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/V1v3kx/Practice/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -76,6 +77,7 @@ Daily practice just to maintain the streak
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/V1v3kx/Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/V1v3kx/Practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
