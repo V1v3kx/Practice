@@ -6,6 +6,7 @@ Daily practice just to maintain the streak
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/V1v3kx/Practice/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/V1v3kx/Practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/V1v3kx/Practice/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/V1v3kx/Practice/tree/main/0217-contains-duplicate/) | Easy |
@@ -53,6 +54,7 @@ Daily practice just to maintain the streak
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/V1v3kx/Practice/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/V1v3kx/Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/V1v3kx/Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Sorting
